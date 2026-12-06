@@ -567,17 +567,42 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);ba
 
 <!-- FOOTER -->
 <style>
-footer{padding:0 max(5vw,16px) calc(28px + env(safe-area-inset-bottom))}
-.ft{max-width:1240px;margin:0 auto;padding:clamp(24px,4vw,40px);display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer{padding:clamp(24px,4vw,48px) max(5vw,16px) calc(24px + env(safe-area-inset-bottom))}
+.ft{max-width:1240px;margin:0 auto;padding:0;overflow:hidden;position:relative}
+.ft::before{content:"";position:absolute;right:-120px;top:-160px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(212,175,55,.18),transparent 70%);pointer-events:none}
+.ft-cta{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding:clamp(24px,4vw,44px);border-bottom:1px solid var(--line)}
+.ft-cta h2{font-size:clamp(26px,3.4vw,42px);color:var(--beige2)}.ft-cta h2 span{color:var(--gold)}
+.ft-grid{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));gap:clamp(24px,3vw,48px);padding:clamp(28px,4vw,48px)}
 .ft .logo{width:64px;height:64px}
-.ft nav{display:flex;gap:4px;flex-wrap:wrap}.ft nav a{padding:12px 14px;text-decoration:none;color:var(--mute);transition:color .25s}.ft nav a:hover{color:var(--gold2)}
-.ft p{margin:0;color:var(--mute);font-size:14px;width:100%;border-top:1px solid var(--line);padding-top:18px}
-@media(max-width:600px){.ft{flex-direction:column;align-items:flex-start}.ft nav a{padding:12px 10px}}
+.ft-brand p{color:var(--mute);margin:18px 0 0;max-width:34ch;font-size:15px}
+.ft-col h3{font:600 13px Manrope,sans-serif;color:var(--gold2);margin:0 0 14px}
+.ft-col ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.ft-col a,.ft-col li>span{display:inline-block;min-width:44px;min-height:40px;padding:8px 0;color:var(--mute);text-decoration:none;font-size:15px;transition:color .25s;overflow-wrap:anywhere}
+.ft-col a:hover{color:var(--beige2)}
+.ft-col address{font-style:normal;color:var(--mute);font-size:15px;line-height:1.6;padding:8px 0}
+.ft-part{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.ft-part a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid rgba(236,226,207,.2);background:rgba(236,226,207,.05);color:var(--beige);text-decoration:none;font-size:14px;transition:border-color .3s}
+.ft-part a b{color:var(--gold2);font-weight:600}
+@media(hover:hover){.ft-part a:hover{border-color:var(--gl)}}
+.ft-bot{display:flex;justify-content:space-between;align-items:center;gap:12px 20px;flex-wrap:wrap;padding:18px clamp(24px,4vw,48px);border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+.ft-bot p{margin:0}
+.top{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--gl);background:transparent;color:var(--gold2);font:600 14px Manrope,sans-serif;cursor:pointer}
+@media(max-width:960px){.ft-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ft-brand{grid-column:1/-1}}
+@media(max-width:520px){.ft-grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:20px 16px}.ft-col:last-child{grid-column:1/-1}.ft-col a{font-size:14px}.ft-cta .btn{width:100%}.ft-bot{flex-direction:column;align-items:flex-start}}
 </style>
 <footer><div class="ft glass">
- <a class="brand" href="#home"><span class="logo"><img src="logo-192.png" alt="" width="64" height="64" loading="lazy"></span><span class="bn"><b>MoMP <span>x</span> Media</b><small>A <em>Blunar.Co</em> Company</small></span></a>
- <nav aria-label="Footer"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
- <p>© <span id="yr"></span> MoMP x Media · Ramanathapuram, Tamil Nadu · Software &amp; technology partner: <a href="https://zeshin.in" style="color:var(--gold2);text-decoration:none;display:inline-block;padding:12px 4px;margin:-12px -4px">Zeshin</a></p>
+ <div class="ft-cta"><h2>Let's make your brand <span>unforgettable</span>.</h2><a class="btn p" href="#contact">Start a project →</a></div>
+ <div class="ft-grid">
+  <div class="ft-brand">
+   <a class="brand" href="#home"><span class="logo"><img src="logo-192.png" alt="" width="64" height="64" loading="lazy"></span><span class="bn"><b>MoMP <span>x</span> Media</b><small>A <em>Blunar.Co</em> Company</small></span></a>
+   <p>Digital marketing and personal branding studio from Ramanathapuram, Tamil Nadu — creating in Tamil, English and more.</p>
+   <div class="ft-part"><a href="https://blunar.co.in">Part of <b>Blunar Co</b></a><a href="https://zeshin.in">Tech partner <b>Zeshin</b></a></div>
+  </div>
+  <div class="ft-col"><h3>Explore</h3><ul><li><a href="#home">Home</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#team">Team</a></li><li><a href="#contact">Contact</a></li></ul></div>
+  <div class="ft-col"><h3>Services</h3><ul><li><a href="#services">Social Media Management</a></li><li><a href="#services">Content Creation</a></li><li><a href="#services">Performance Ads</a></li><li><a href="#services">Personal Branding</a></li><li><a href="#services">Brand Identity &amp; Web</a></li></ul></div>
+  <div class="ft-col"><h3>Contact</h3><ul><li><a href="mailto:mompxmedia@gmail.com">mompxmedia@gmail.com</a></li><li><address>No. 30, Mariyamman Kovil Street,<br>Ramanathapuram – 623501,<br>Tamil Nadu, India</address></li></ul></div>
+ </div>
+ <div class="ft-bot"><p>© <span id="yr"></span> MoMP x Media. All rights reserved.</p><button class="top" id="toTop" type="button">Back to top ↑</button></div>
 </div></footer>
 
 <script>
@@ -692,6 +717,7 @@ sl.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();go
 let auto=setInterval(()=>{if(document.getElementById('pg-home').classList.contains('on')&&!sl.matches(':hover'))goTo(idx()+1)},5000);
 ['pointerdown','touchstart'].forEach(ev=>sl.addEventListener(ev,()=>{clearInterval(auto)},{passive:true}));
 paint();
+document.getElementById('toTop').addEventListener('click',()=>window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'}));
 document.getElementById('yr').textContent=new Date().getFullYear();
 
 /* Scroll reveal */
