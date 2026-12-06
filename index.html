@@ -253,7 +253,7 @@ a.st{display:block;text-decoration:none;transition:border-color .3s,transform .5
 </style>
 <div class="band" style="padding-bottom:0"><div class="wrap stats">
  <div class="glass st rv" style="--i:0"><b>10+</b><span>Clients we've worked with</span></div>
- <div class="glass st rv" style="--i:1"><b>5</b><span>Core services under one roof</span></div>
+ <div class="glass st rv" style="--i:1"><b>40+</b><span>Services across 5 areas, under one roof</span></div>
  <div class="glass st rv" style="--i:2"><b class="w">Multilingual</b><span>Content in Tamil, English and more languages</span></div>
  <a class="glass st rv zp" style="--i:3" href="https://zeshin.in"><b class="w">Zeshin</b><span>Our software &amp; technology partner&nbsp;↗</span></a>
 </div></div>
@@ -278,11 +278,11 @@ a.st{display:block;text-decoration:none;transition:border-color .3s,transform .5
  <div class="sh rv"><h2>Two disciplines. <span class="gold">One goal.</span></h2><p>Turn attention into trust, and trust into growth — for your business and for you.</p></div>
  <div class="duo">
   <div class="glass dp rv l"><small>For businesses</small><h3>Digital Marketing</h3><p>Content, campaigns and channels managed end to end, so your business shows up consistently and brings in real enquiries.</p>
-   <ul><li>Social media management</li><li>Content &amp; reel production</li><li>Meta &amp; Google ads</li><li>Brand identity &amp; web</li></ul>
-   <a class="btn s" href="#services">See marketing services →</a></div>
+   <ul><li>Social media management</li><li>Search engine optimization</li><li>Paid ads &amp; campaigns</li><li>Lead generation</li></ul>
+   <a class="btn s" href="#services" data-cat="dm">See all 10 marketing services →</a></div>
   <div class="glass dp b rv r"><small>For founders &amp; professionals</small><h3>Personal Branding</h3><p>Positioning, profiles and content that make you the recognised, trusted name in your field.</p>
-   <ul><li>Founder &amp; leader branding</li><li>LinkedIn &amp; Instagram growth</li><li>Professional photo &amp; video</li><li>Personal brand kits</li></ul>
-   <a class="btn s" href="#services">See branding services →</a></div>
+   <ul><li>Personal brand strategy</li><li>LinkedIn branding</li><li>Instagram personal branding</li><li>Reputation management</li></ul>
+   <a class="btn s" href="#services" data-cat="pb">See all 10 branding services →</a></div>
  </div>
 </div></div>
 
@@ -301,6 +301,8 @@ a.st{display:block;text-decoration:none;transition:border-color .3s,transform .5
 .photo.fit{background:radial-gradient(60% 80% at 50% 40%,#2e230b,#0a0805 70%,#070707)}.photo.fit::after{display:none}
 @media(hover:hover){.slide:hover .photo.ill>svg{transform:scale(1.05)}}
 .slide p{color:var(--mute);margin:14px 4px 0;font-size:15px}
+.slide .more{display:inline-flex;align-items:center;min-height:44px;margin:2px 4px 0;color:var(--gold2);font-weight:600;font-size:14px;text-decoration:none}
+@media(hover:hover){.slide .more:hover{color:var(--beige2)}}
 @media(max-width:960px){.slide{flex-basis:calc((100% - 20px)/2)}}
 @media(max-width:600px){.slide{flex-basis:84%}}
 .dots{display:flex;gap:8px;justify-content:center;margin-top:22px}
@@ -308,7 +310,7 @@ a.st{display:block;text-decoration:none;transition:border-color .3s,transform .5
 .dots i.on{width:26px;background:var(--gold)}
 </style>
 <div class="band"><div class="wrap">
- <div class="sl-head rv"><div><h2 style="font-size:clamp(32px,4.2vw,52px)">What we do best</h2><p style="color:var(--mute);margin:10px 0 0;max-width:46ch">Five services, crafted to work together for your brand.</p></div>
+ <div class="sl-head rv"><div><h2 style="font-size:clamp(32px,4.2vw,52px)">What we do best</h2><p style="color:var(--mute);margin:10px 0 0;max-width:46ch">Swipe through the work we do — each crafted to work together for your brand.</p></div>
   <div class="sl-nav"><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button></div></div>
  <div class="slider rv" id="slider" tabindex="0" aria-label="Services showcase"></div>
  <div class="dots" id="dots" aria-hidden="true"></div>
@@ -371,24 +373,29 @@ a.st{display:block;text-decoration:none;transition:border-color .3s,transform .5
 .grp .side h2{font-size:clamp(30px,3.6vw,44px);margin-bottom:14px}.grp .side p{color:var(--mute);margin:0 0 22px}
 .grp .side .photo{aspect-ratio:4/3}
 
+.grp .side .cnt{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;font-size:13px;font-weight:600;color:var(--gold2);border:1px solid var(--gl);background:rgba(212,175,55,.08);margin-bottom:16px}
+.jump{display:flex;gap:10px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding:4px 2px 10px}
+.jump::-webkit-scrollbar{display:none}
+.jump button{flex:none;min-height:46px;padding:0 18px;border-radius:999px;border:1px solid rgba(236,226,207,.2);background:rgba(236,226,207,.05);color:var(--beige);font:500 15px Manrope,sans-serif;cursor:pointer;white-space:nowrap;transition:border-color .3s,background .3s,color .3s}
+.jump button b{color:var(--gold2);font-weight:600;margin-left:6px}
+@media(hover:hover){.jump button:hover{border-color:var(--gl);background:rgba(212,175,55,.1);color:var(--beige2)}}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fx{padding:22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 16px;align-items:start;transition:border-color .3s,transform .5s var(--ease)}
+@media(hover:hover){.fx:hover{border-color:var(--gl);transform:translate3d(0,-4px,0)}}
+.fx em{grid-row:1/3;font:400 24px/1 Marcellus,Georgia,serif;font-style:normal;color:transparent;-webkit-text-stroke:1px var(--gold);padding-top:2px;min-width:30px}
+.fx h3{font-size:19px;line-height:1.25;color:var(--beige2)}
+.fx p{margin:0;color:var(--mute);font-size:14.5px;line-height:1.55}
+.feat .rv{transition-delay:calc(var(--i)*.05s)}
 @media(max-width:960px){.grp{grid-template-columns:1fr}.grp .side{position:static}.grp .side .photo{aspect-ratio:16/9}}
-@media(max-width:700px){.svc{grid-template-columns:1fr}}
+@media(max-width:700px){.svc,.feat{grid-template-columns:1fr}.fx{padding:18px}}
 </style>
 <div class="band ph"><div class="wrap rv">
  <span class="tag glass">Services</span>
  <h1>Everything your brand needs to <span class="gold">stand out</span>.</h1>
- <p class="lead">Pick a single service or let us run your complete digital presence. Every engagement starts with a strategy built for your business.</p>
+ <p class="lead">42 services across five areas — pick one, or let us run your complete digital presence. Every engagement starts with a strategy built for your business.</p>
 </div></div>
-<div class="band" style="padding-top:0"><div class="wrap grp">
- <div class="side rv l"><h2>Digital Marketing</h2><p>Content, campaigns and channels managed end to end for businesses that want steady growth.</p>
-  <div class="photo art" style="--x:70%;--y:30%" data-img="dm"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M14 80l22-24 16 14 34-40"/><path d="M66 30h20v20"/></svg></div></div>
- <div class="svc" id="svcDM"></div>
-</div></div>
-<div class="band beige"><div class="wrap grp">
- <div class="side rv l"><h2>Personal <span class="gold">Branding</span></h2><p>For founders, professionals and creators who want to be known for what they do best.</p>
-  <div class="photo art" style="--x:40%;--y:35%;--c1:#f6f0e4;--c2:#c9a24a" data-img="pb"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="36" r="16"/><path d="M20 88c4-18 16-28 30-28s26 10 30 28"/></svg></div></div>
- <div class="svc" id="svcPB"></div>
-</div></div>
+<div class="band" style="padding-top:0;padding-bottom:0"><div class="wrap"><div class="jump rv" id="jump" role="navigation" aria-label="Service categories"></div></div></div>
+<div id="svcCats"></div>
 <div class="band"><div class="wrap glass ctaband rv">
  <h2>Not sure where to start?</h2>
  <p>We'll review your current presence and recommend the right mix — free.</p>
@@ -547,6 +554,9 @@ textarea{min-height:140px;resize:vertical}
 input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);background:rgba(255,255,255,.08)}
 .msg{display:none;padding:14px 16px;border-radius:14px;border:1px solid var(--gl);background:rgba(212,175,55,.08);font-size:15px}
 .msg.on{display:block;animation:inR .5s var(--ease) both}
+.msg.ok{border-color:rgba(130,200,140,.45);background:rgba(130,200,140,.08)}
+.msg.err{border-color:rgba(230,120,100,.45);background:rgba(230,120,100,.08)}
+.form .btn[disabled]{opacity:.6;cursor:progress;transform:none}
 @media(max-width:860px){.ct{grid-template-columns:1fr}}
 @media(max-width:520px){.form .two{grid-template-columns:1fr}.form,.info{padding:22px}.form .btn{width:100%}}
 </style>
@@ -563,6 +573,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);ba
   <div><small>Part of</small><a href="https://blunar.co.in">Blunar Co · blunar.co.in</a></div>
  </div>
  <form class="glass form rv r" id="cform" novalidate>
+  <input type="text" name="_honey" id="f-honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
   <div class="two">
    <label>Your name<input id="f-name" required autocomplete="name"></label>
    <label>Business / brand<input id="f-biz" autocomplete="organization"></label>
@@ -571,7 +582,7 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--gold);ba
    <label>Email<input id="f-mail" type="email" required autocomplete="email" inputmode="email"></label>
    <label>Phone<input id="f-ph" type="tel" autocomplete="tel" inputmode="tel"></label>
   </div>
-  <label>I'm interested in<select id="f-svc"><option>Social media management</option><option>Content creation</option><option>Performance ads</option><option>Personal branding</option><option>Brand identity &amp; web</option><option>Full digital presence</option></select></label>
+  <label>I'm interested in<select id="f-svc"><option>Digital Marketing</option><option>Personal Branding</option><option>Creative &amp; Brand Development</option><option>Business Growth &amp; Strategy</option><option>Website &amp; Digital Presence</option><option>A mix of these</option><option>Not sure yet — please advise</option></select></label>
   <label>Tell us about your goals<textarea id="f-msg"></textarea></label>
   <button class="btn p" type="submit" style="justify-self:start">Send enquiry →</button>
   <div class="msg" id="fmsg" role="status"></div>
@@ -614,7 +625,7 @@ footer{padding:clamp(24px,4vw,48px) max(5vw,16px) calc(24px + env(safe-area-inse
    <div class="ft-part"><a href="https://blunar.co.in">Part of <b>Blunar Co</b></a><a href="https://zeshin.in">Tech partner <b>Zeshin</b></a></div>
   </div>
   <div class="ft-col"><h3>Explore</h3><ul><li><a href="#home">Home</a></li><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#team">Team</a></li><li><a href="#contact">Contact</a></li></ul></div>
-  <div class="ft-col"><h3>Services</h3><ul><li><a href="#services">Social Media Management</a></li><li><a href="#services">Content Creation</a></li><li><a href="#services">Performance Ads</a></li><li><a href="#services">Personal Branding</a></li><li><a href="#services">Brand Identity &amp; Web</a></li></ul></div>
+  <div class="ft-col"><h3>Services</h3><ul><li><a href="#services" data-cat="dm">Digital Marketing</a></li><li><a href="#services" data-cat="pb">Personal Branding</a></li><li><a href="#services" data-cat="cb">Creative &amp; Brand</a></li><li><a href="#services" data-cat="gs">Growth &amp; Strategy</a></li><li><a href="#services" data-cat="wd">Website &amp; Digital</a></li></ul></div>
   <div class="ft-col"><h3>Contact</h3><ul><li><a href="mailto:mompxmedia@gmail.com">mompxmedia@gmail.com</a></li><li><address>No. 30, Mariyamman Kovil Street,<br>Ramanathapuram – 623501,<br>Tamil Nadu, India</address></li></ul></div>
  </div>
  <div class="ft-bot"><p>© <span id="yr"></span> MoMP x Media. All rights reserved.</p><button class="top" id="toTop" type="button">Back to top ↑</button></div>
@@ -632,21 +643,67 @@ const I={
  mic:'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3"/>',
  id:'<rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="12" r="2.5"/><path d="M14 10h4M14 14h4"/>'
 };
-const DM=[
- ['social','Social Media Management','Instagram, Facebook, YouTube and LinkedIn handled end to end, so your brand shows up consistently.',['Monthly content calendar','Posting & community replies','Monthly performance report']],
- ['content','Content Creation','Reels, photo shoots, carousels and graphics that look premium and stop the scroll.',['Product & business shoots','Short-form video & editing','Multilingual copy — Tamil, English & more']],
- ['ads','Performance Ads','Meta and Google campaigns that bring enquiries, footfall and sales, not just likes.',['Audience & offer strategy','Ad creatives & copy','Budget tracking & optimisation']],
- ['web','Brand Identity & Web','Logos, brand kits and websites that make a strong first impression, with tech support from Blunar Co.',['Logo & visual identity','Website & landing pages','Google Business Profile']]
+const CATS=[
+ {k:'dm',t:'Digital Marketing',tag:'For businesses',d:'Grow your business online with marketing that brings real enquiries, not just likes.',sc:0,items:[
+  ['Social Media Management','Planning, posting and community management across Instagram, Facebook, YouTube and LinkedIn.'],
+  ['Content Marketing','Posts, reels, blogs and carousels that educate, entertain and convert.'],
+  ['Search Engine Optimization (SEO)','Rank higher on Google with keyword research, on-page fixes and local SEO.'],
+  ['Paid Advertising & Campaigns','Meta and Google ad campaigns planned, designed and managed for return.'],
+  ['Lead Generation','Funnels, forms and offers that turn visitors into enquiries.'],
+  ['Brand Awareness','Campaigns that put your name in front of the right local and online audiences.'],
+  ['Influencer Marketing','Partnerships with creators who already speak to your customers.'],
+  ['Email Marketing','Newsletters and automated sequences that keep customers coming back.'],
+  ['Performance Marketing','Campaigns optimised against clear targets — leads, sales and cost per result.'],
+  ['Marketing Analytics & Reports','Clear monthly reports on what is working and what we will do next.']]},
+ {k:'pb',t:'Personal Branding',tag:'For founders & professionals',d:'Become the recognised, trusted name in your field.',sc:2,items:[
+  ['Personal Brand Strategy','Define your positioning, audience and the story you want to be known for.'],
+  ['Professional Profile Optimization','Profiles, bios and photos that make a strong first impression.'],
+  ['Content & Thought Leadership','Posts, articles and videos that share your expertise and ideas.'],
+  ['Personal Identity Development','A consistent personal look, voice and visual identity.'],
+  ['Reputation Management','Monitor and shape what people find and say about you online.'],
+  ['LinkedIn Branding','Profile, content and network growth for professional credibility.'],
+  ['Instagram Personal Branding','Reels, stories and a feed that build a loyal following.'],
+  ['Public Relations','Media features, interviews and speaking opportunities.'],
+  ['Audience Engagement','Conversations and community that turn followers into fans.'],
+  ['Authority Building','Become the go-to name in your field through consistent visibility.']]},
+ {k:'cb',t:'Creative & Brand Development',tag:'Look & story',d:'Visuals and stories that make your brand unmistakable.',sc:4,items:[
+  ['Logo & Visual Identity','Logos, colour palettes and typography that define your brand.'],
+  ['Graphic Design','Social posts, brochures, banners and print materials.'],
+  ['Brand Guidelines','A clear rulebook so your brand looks the same everywhere.'],
+  ['Promotional Creatives','Offer, festive and launch creatives that drive action.'],
+  ['Video Editing & Reels','Short-form edits with strong hooks, captions and music.'],
+  ['Photography & Videography','Product, business and portrait shoots.'],
+  ['Brand Storytelling','The narrative that connects your brand with people.'],
+  ['Creative Campaigns','Big ideas carried consistently across every channel.']]},
+ {k:'gs',t:'Business Growth & Strategy',tag:'Plan & scale',d:'Strategy and insight that turn marketing into measurable growth.',sc:3,items:[
+  ['Market Research','Understand your market, customers and opportunities.'],
+  ['Competitor Analysis','See what competitors do well — and where you can win.'],
+  ['Customer Acquisition','Channels and offers that bring in new customers.'],
+  ['Conversion Optimization','Turn more visitors and enquiries into paying customers.'],
+  ['Marketing Strategy','A clear plan with goals, channels, budget and timelines.'],
+  ['Business Positioning','Stand for something clear and different in your market.'],
+  ['Customer Retention','Keep customers returning with loyalty offers and follow-ups.'],
+  ['Growth Consulting','Ongoing guidance from founders who build and grow businesses.']]},
+ {k:'wd',t:'Website & Digital Presence',tag:'With Zeshin',d:'A fast, credible home online — built with Zeshin, our software & technology partner.',sc:5,items:[
+  ['Business Website Development','Fast, mobile-friendly websites that represent your business well.'],
+  ['Landing Page Design','Focused pages built to convert campaign traffic.'],
+  ['Portfolio Development','Showcase your work and achievements professionally.'],
+  ['Website SEO','Technical and on-page SEO so your site gets found.'],
+  ['Online Reputation','Google Business Profile, reviews and listings, managed.'],
+  ['Digital Portfolio Management','Keep your online profiles and portfolios current.']]}
 ];
-const PB=[
- ['person','Founder & Leader Branding','Position yourself as the face and voice of your business.',['Personal brand strategy','LinkedIn profile & content','Thought-leadership posts']],
- ['star','Creator & Influencer Growth','Grow a loyal audience around what you know and love.',['Niche & content pillars','Reel scripting & editing','Collaboration support']],
- ['mic','Professional Branding','For doctors, educators, consultants and experts who want to be known.',['Profile photography','Expert videos & talks','Reputation management']],
- ['id','Personal Brand Kit','A cohesive look across every platform you appear on.',['Personal logo & colours','Post & story templates','Bio & profile copywriting']]
-];
-const card=([ic,t,d,l],i)=>`<article class="glass card rv" style="transition-delay:${(i%2)*.1}s"><div class="ic"><svg viewBox="0 0 24 24">${I[ic]}</svg></div><h3>${t}</h3><p>${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></article>`;
-document.getElementById('svcDM').innerHTML=DM.map(card).join('');
-document.getElementById('svcPB').innerHTML=PB.map(card).join('');
+function renderCats(){
+document.getElementById('jump').innerHTML=CATS.map(c=>`<button type="button" data-k="${c.k}">${c.t}<b>${c.items.length}</b></button>`).join('');
+document.getElementById('svcCats').innerHTML=CATS.map((c,ci)=>`<div class="band${ci%2?' beige':''}" id="cat-${c.k}"><div class="wrap grp">
+ <div class="side rv l"><span class="cnt">${c.tag} · ${c.items.length} services</span><h2>${c.t}</h2><p>${c.d}</p>
+  <div class="photo ill fit"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${SCENES[c.sc]('c'+c.k)}</svg></div></div>
+ <div class="feat">${c.items.map(([t,d],i)=>`<article class="glass fx rv" style="--i:${i%4}"><em>${String(i+1).padStart(2,'0')}</em><h3>${t.replace('&','&amp;')}</h3><p>${d}</p></article>`).join('')}</div>
+</div></div>`).join('');
+}
+const goCat=k=>{const el=document.getElementById('cat-'+k);if(!el)return;const top=el.getBoundingClientRect().top+scrollY-96;window.scrollTo({top,behavior:reduce?'auto':'smooth'})};
+document.getElementById('jump').addEventListener('click',e=>{const b=e.target.closest('button');if(b)goCat(b.dataset.k)});
+let pendingCat=null;
+document.addEventListener('click',e=>{const a=e.target.closest('a[data-cat]');if(!a)return;pendingCat=a.dataset.cat;if(location.hash==='#services'){e.preventDefault();goCat(pendingCat);pendingCat=null}});
 
 /* Slider — each slide's photo is a frame: drop an <img> inside .photo to use a real image */
 const G='rgba(236,226,207,';
@@ -708,18 +765,74 @@ ${[['#0d0d0d',-16,'url(#gd'+s+')'],['url(#gd'+s+')',0,'none'],['#ece2cf',16,'non
 <g transform="translate(70 300) rotate(-35)"><path d="M0 0L14-40 28 0 14 22Z" fill="url(#gd${s})"/><path d="M14-40V4" stroke="#0b0b0b" stroke-width="2"/><circle cx="14" cy="4" r="3" fill="#0b0b0b"/><rect x="2" y="22" width="24" height="70" rx="6" fill="#1a1917" stroke="#33302a"/></g>`
 ];
 const SL=[
- ['Social Media','Consistent, on-brand presence across every platform your customers use.'],
- ['Content Production','Shoots, reels and designs that make your brand look as good as it is.'],
- ['Personal Branding','Turn founders and professionals into recognised, trusted names.'],
- ['Performance Ads','Campaigns built to bring enquiries and sales, measured every week.'],
- ['Brand Identity','Logos, colours and kits that make every touchpoint feel premium.']
+ ['Social Media','Consistent, on-brand presence across every platform your customers use.',0,'dm'],
+ ['Search Engine Optimization','Climb Google rankings and get found by customers already searching for you.',6,'dm'],
+ ['Content Production','Shoots, reels and designs that make your brand look as good as it is.',1,'cb'],
+ ['Personal Branding','Turn founders and professionals into recognised, trusted names.',2,'pb'],
+ ['Lead Generation','Funnels, forms and offers that turn visitors into real enquiries.',7,'dm'],
+ ['Performance Ads','Campaigns built to bring enquiries and sales, measured every week.',3,'dm'],
+ ['Influencer Marketing','Creators your customers already follow, telling your story.',8,'dm'],
+ ['Brand Identity','Logos, colours and kits that make every touchpoint feel premium.',4,'cb'],
+ ['Reputation Management','Reviews, ratings and what people find about you — managed with care.',10,'pb'],
+ ['Websites','Fast, mobile-friendly websites built with Zeshin, our technology partner.',5,'wd'],
+ ['Growth Strategy','A clear roadmap from where you are to where you want to be.',9,'gs']
 ];
 document.getElementById('fanL').innerHTML=`<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">${SCENES[0]('fL')}</svg>`;
 document.getElementById('fanR').innerHTML=`<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice">${SCENES[3]('fR')}</svg>`;
-{const w=['Social Media','Content Production','Personal Branding','Performance Ads','Brand Identity','Reels & Shoots','LinkedIn Growth'];const one=w.map(x=>`<span>${x}<i>✦</i></span>`).join('');document.getElementById('mq').innerHTML=one+one;}
+{const w=['Social Media','SEO','Personal Branding','Paid Ads','Lead Generation','Brand Identity','Reels & Video','Websites','Growth Strategy','Reputation Management'];const one=w.map(x=>`<span>${x}<i>✦</i></span>`).join('');document.getElementById('mq').innerHTML=one+one;}
 [['dm',3],['pb',2],['contact',4]].forEach(([k,i])=>{const el=document.querySelector(`[data-img="${k}"]`);if(!el)return;el.className=el.className.replace('art','ill');el.removeAttribute('style');el.querySelector('svg')?.remove();el.classList.add('fit');el.insertAdjacentHTML('afterbegin',`<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${SCENES[i]('x'+k)}</svg>`)});
+SCENES.push(s=>defs(s)+`<circle cx="200" cy="220" r="150" fill="#d4af37" opacity=".07"/>
+<g filter="url(#sh${s})"><rect x="34" y="86" width="300" height="236" rx="16" fill="#0d0d0d" stroke="url(#gd${s})" stroke-width="2"/></g>
+<rect x="34" y="86" width="300" height="30" rx="16" fill="#1a1712"/><rect x="34" y="102" width="300" height="14" fill="#1a1712"/>
+<circle cx="54" cy="101" r="5" fill="#d4af37"/><circle cx="70" cy="101" r="5" fill="${G}.5)"/><circle cx="86" cy="101" r="5" fill="${G}.25)"/>
+<rect x="112" y="94" width="150" height="14" rx="7" fill="#0b0b0b" stroke="${G}.15)"/>
+<rect x="50" y="130" width="268" height="92" rx="10" fill="url(#gd${s})"/><rect x="66" y="152" width="120" height="10" rx="5" fill="#0b0b0b" opacity=".8"/><rect x="66" y="170" width="86" height="7" rx="3.5" fill="#0b0b0b" opacity=".5"/><rect x="66" y="190" width="56" height="18" rx="9" fill="#0b0b0b"/>
+<circle cx="268" cy="176" r="26" fill="#fff6d6" opacity=".55"/>
+${[50,141,232].map(x=>`<rect x="${x}" y="234" width="86" height="72" rx="8" fill="#17140e" stroke="${G}.12)"/><rect x="${x+10}" y="246" width="40" height="26" rx="4" fill="#d4af37" opacity=".5"/><rect x="${x+10}" y="280" width="62" height="5" rx="2.5" fill="${G}.6)"/><rect x="${x+10}" y="291" width="40" height="5" rx="2.5" fill="${G}.3)"/>`).join('')}
+<g filter="url(#sh${s})"><rect x="284" y="230" width="92" height="170" rx="16" fill="#0b0b0b" stroke="url(#gd${s})" stroke-width="2"/></g>
+<rect x="292" y="244" width="76" height="144" rx="10" fill="#17140e"/><rect x="298" y="252" width="64" height="48" rx="6" fill="url(#gd${s})"/><rect x="298" y="308" width="50" height="5" rx="2.5" fill="${G}.7)"/><rect x="298" y="318" width="36" height="5" rx="2.5" fill="${G}.35)"/>
+<rect x="298" y="332" width="64" height="20" rx="6" fill="#221b0e"/><rect x="298" y="358" width="64" height="20" rx="6" fill="#221b0e"/>
+<g transform="translate(150 330)"><path d="M0 0l0 34 9-9 9 15 6-3-9-15 13-1z" fill="#ece2cf" stroke="#0b0b0b" stroke-width="1.5"/></g>`);
+/* extra slider scenes: 6 SEO, 7 Lead gen, 8 Influencer, 9 Growth roadmap, 10 Reputation */
+SCENES.push(s=>defs(s)+`<circle cx="200" cy="230" r="150" fill="#d4af37" opacity=".07"/>
+${glass(s,40,70,320,52,26)}<circle cx="74" cy="96" r="11" fill="none" stroke="#f1d98a" stroke-width="3"/><path d="M82 104l9 9" stroke="#f1d98a" stroke-width="3" stroke-linecap="round"/><rect x="104" y="91" width="150" height="9" rx="4.5" fill="${G}.75)"/><rect x="300" y="84" width="44" height="24" rx="12" fill="url(#gd${s})"/>
+<g filter="url(#sh${s})"><rect x="40" y="142" width="320" height="86" rx="16" fill="#1d170b" stroke="url(#gd${s})" stroke-width="2"/></g>
+<rect x="58" y="160" width="40" height="22" rx="11" fill="url(#gd${s})"/><text x="68" y="176" font-family="Manrope,sans-serif" font-size="13" font-weight="700" fill="#111">#1</text>
+<rect x="110" y="164" width="150" height="8" rx="4" fill="#f1d98a"/><rect x="58" y="194" width="250" height="6" rx="3" fill="${G}.55)"/><rect x="58" y="207" width="190" height="6" rx="3" fill="${G}.3)"/>
+${[248,330].map((y,i)=>`<rect x="40" y="${y}" width="320" height="70" rx="14" fill="#121110" stroke="${G}.12)"/><rect x="58" y="${y+16}" width="${130-i*20}" height="7" rx="3.5" fill="${G}.5)"/><rect x="58" y="${y+32}" width="230" height="5" rx="2.5" fill="${G}.22)"/><rect x="58" y="${y+44}" width="170" height="5" rx="2.5" fill="${G}.15)"/>`).join('')}
+<g transform="translate(330 300)"><circle r="30" fill="#0b0b0b" stroke="url(#gd${s})" stroke-width="3" filter="url(#sh${s})"/><path d="M0 14V-14M-10-4L0-14 10-4" stroke="#f8e7a8" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>`);
+SCENES.push(s=>defs(s)+`<circle cx="200" cy="230" r="150" fill="#d4af37" opacity=".07"/>
+${[[0,70],[1,78],[2,64],[3,90],[4,72],[5,84],[6,60]].map(([i,y])=>`<circle cx="${110+i*30}" cy="${y}" r="9" fill="${i%2?'#ece2cf':'url(#gd'+s+')'}" opacity="${.5+i*.07}"/>`).join('')}
+<g filter="url(#sh${s})"><path d="M70 110H330L290 180H110Z" fill="url(#gd${s})" opacity=".95"/><path d="M114 190H286L258 250H142Z" fill="url(#gd${s})" opacity=".75"/><path d="M146 260H254L234 310H166Z" fill="url(#gd${s})" opacity=".55"/></g>
+<path d="M70 110H330M114 190H286M146 260H254" stroke="#fff6d6" stroke-width="2" opacity=".5"/>
+${[[200,140],[200,218],[200,284]].map(([x,y],i)=>`<rect x="${x-34+i*6}" y="${y}" width="${68-i*12}" height="8" rx="4" fill="#0b0b0b" opacity=".55"/>`).join('')}
+<path d="M200 318V344" stroke="#f1d98a" stroke-width="3" stroke-dasharray="4 5"/>
+${glass(s,110,350,180,76,18)}<circle cx="138" cy="388" r="14" fill="url(#gd${s})"/><path d="M131 388l5 5 9-10" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="162" y="374" width="104" height="8" rx="4" fill="${G}.85)"/><rect x="162" y="390" width="74" height="6" rx="3" fill="${G}.4)"/><rect x="162" y="402" width="88" height="6" rx="3" fill="${G}.25)"/>`);
+SCENES.push(s=>defs(s)+`<circle cx="200" cy="220" r="150" fill="#d4af37" opacity=".07"/>
+<g filter="url(#sh${s})"><rect x="130" y="70" width="140" height="270" rx="24" fill="#0d0d0d" stroke="url(#gd${s})" stroke-width="2"/></g>
+<rect x="140" y="82" width="120" height="246" rx="16" fill="url(#gd${s})" opacity=".85"/><path d="M140 300C170 270 210 290 260 250V312Q260 328 244 328H156Q140 328 140 312Z" fill="#0b0b0b" opacity=".45"/>
+<circle cx="200" cy="190" r="26" fill="#0b0b0b" opacity=".7"/><path d="M192 176l22 14-22 14z" fill="#f8e7a8"/>
+<circle cx="160" cy="104" r="10" fill="#0b0b0b" opacity=".6"/><rect x="176" y="99" width="50" height="6" rx="3" fill="#0b0b0b" opacity=".5"/>
+<g transform="translate(78 120)"><circle r="32" fill="#141210" stroke="#ece2cf" stroke-width="2.5" filter="url(#sh${s})"/><circle cy="-6" r="11" fill="#ece2cf"/><path d="M-18 18C-14 6-8 2 0 2S14 6 18 18" fill="#ece2cf"/></g>
+<g transform="translate(322 250)"><circle r="32" fill="#141210" stroke="url(#gd${s})" stroke-width="2.5" filter="url(#sh${s})"/><circle cy="-6" r="11" fill="#d4af37"/><path d="M-18 18C-14 6-8 2 0 2S14 6 18 18" fill="#d4af37"/></g>
+<path d="M104 140C120 170 128 190 132 210M296 236C284 230 276 226 270 224" fill="none" stroke="${G}.35)" stroke-width="2" stroke-dasharray="4 6"/>
+${heart(60,200,1.4,'#f1d98a')}${heart(318,160,1.1,'#ece2cf')}${heart(96,300,.9,'url(#gd'+s+')')}
+${glass(s,36,370,160,54,27)}<circle cx="64" cy="397" r="12" fill="#ece2cf"/><circle cx="84" cy="397" r="12" fill="url(#gd${s})" stroke="#141210" stroke-width="3"/><rect x="108" y="390" width="70" height="7" rx="3.5" fill="${G}.8)"/><rect x="108" y="402" width="46" height="5" rx="2.5" fill="${G}.4)"/>`);
+SCENES.push(s=>defs(s)+`<circle cx="200" cy="230" r="150" fill="#d4af37" opacity=".07"/>
+<g transform="translate(0 -40)"><path d="M0 420L90 330L150 370L250 230L320 280L400 190V500H0Z" fill="#15120c"/><path d="M0 420L90 330L150 370L250 230L320 280L400 190" fill="none" stroke="${G}.15)" stroke-width="2"/>
+<path d="M80 420C130 400 120 350 170 340S230 300 240 250S300 190 300 130" fill="none" stroke="url(#gd${s})" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+${[[80,420,'1'],[170,340,'2'],[240,252,'3']].map(([x,y,n])=>`<g transform="translate(${x} ${y})"><circle r="16" fill="#0b0b0b" stroke="#f1d98a" stroke-width="2.5"/><text y="5" text-anchor="middle" font-family="Marcellus,Georgia,serif" font-size="15" fill="#f1d98a">${n}</text></g>`).join('')}
+<g transform="translate(300 128)" filter="url(#sh${s})"><path d="M0 0V-70" stroke="#ece2cf" stroke-width="4" stroke-linecap="round"/><path d="M0-70H52L40-56L52-42H0Z" fill="url(#gd${s})"/><ellipse cy="2" rx="22" ry="6" fill="#2a2214"/></g></g>
+${glass(s,34,90,150,96,18)}<rect x="52" y="108" width="80" height="7" rx="3.5" fill="${G}.85)"/>${[0,1,2].map(i=>`<circle cx="60" cy="${134+i*16}" r="5" fill="${i<2?'#d4af37':'none'}" stroke="#d4af37" stroke-width="2"/><rect x="74" y="${131+i*16}" width="${88-i*18}" height="6" rx="3" fill="${G}${i<2?'.6':'.3'})"/>`).join('')}`);
+SCENES.push(s=>defs(s)+`<circle cx="200" cy="220" r="150" fill="#d4af37" opacity=".07"/>
+${glass(s,50,70,300,150,22)}<circle cx="86" cy="106" r="16" fill="url(#gd${s})"/><rect x="112" y="98" width="120" height="8" rx="4" fill="${G}.85)"/><rect x="112" y="112" width="80" height="6" rx="3" fill="${G}.4)"/>
+<text x="74" y="186" font-family="Marcellus,Georgia,serif" font-size="46" fill="#f8e7a8">5.0</text>
+${[0,1,2,3,4].map(i=>`<path transform="translate(${158+i*34} 158) scale(2.3)" d="M6 0l1.8 4 4.2.4-3.2 2.8 1 4.2L6 9.2 2.2 11.4l1-4.2L0 4.4 4.2 4z" fill="url(#gd${s})"/>`).join('')}
+${[[40,250,230,'#ece2cf'],[130,330,230,'#d4af37']].map(([x,y,w,c])=>`<g filter="url(#sh${s})"><rect x="${x}" y="${y}" width="${w}" height="64" rx="18" fill="#14120e" stroke="${G}.18)"/></g><circle cx="${x+30}" cy="${y+32}" r="13" fill="${c}"/><rect x="${x+54}" y="${y+20}" width="${w-90}" height="6" rx="3" fill="${G}.7)"/><rect x="${x+54}" y="${y+34}" width="${w-120}" height="5" rx="2.5" fill="${G}.35)"/>${[0,1,2,3,4].map(i=>`<path transform="translate(${x+54+i*12} ${y+44})" d="M4 0l1.2 2.7 2.8.3-2.1 1.9.6 2.8L4 6.2 1.5 7.7l.6-2.8L0 3l2.8-.3z" fill="#f1d98a"/>`).join('')}`).join('')}
+<g transform="translate(320 410)" filter="url(#sh${s})"><path d="M0-40L32-28V-4C32 18 16 32 0 40C-16 32-32 18-32-4V-28Z" fill="#0b0b0b" stroke="url(#gd${s})" stroke-width="3"/><path d="M-12 0l8 8 16-18" fill="none" stroke="#f8e7a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>`);
+renderCats();
 const sl=document.getElementById('slider'),dots=document.getElementById('dots');
-sl.innerHTML=SL.map(([t,d],i)=>`<div class="slide"><div class="photo ill"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${t} illustration">${SCENES[i]('s'+i)}</svg><div class="cap"><small>Service</small><b>${t}</b></div></div><p>${d}</p></div>`).join('');
+sl.innerHTML=SL.map(([t,d,sc,c],i)=>`<div class="slide"><div class="photo ill"><svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${t} illustration">${SCENES[sc]('s'+i)}</svg><div class="cap"><small>${String(i+1).padStart(2,'0')} / ${SL.length}</small><b>${t}</b></div></div><p>${d}</p><a class="more" href="#services" data-cat="${c}">Explore →</a></div>`).join('');
 dots.innerHTML=SL.map(()=>'<i></i>').join('');
 const slides=[...sl.children];
 const idx=()=>{const l=sl.scrollLeft;let b=0,m=1e9;slides.forEach((s,i)=>{const d=Math.abs(s.offsetLeft-slides[0].offsetLeft-l);if(d<m){m=d;b=i}});return b};
@@ -751,6 +864,7 @@ function show(p,dir){
  if(dir)el.classList.add(dir>0?'in-r':'in-l');
  window.scrollTo(0,0);
  reveal(el);
+ if(p==='services'&&pendingCat){const k=pendingCat;pendingCat=null;setTimeout(()=>goCat(k),450)}
  current=p;busy=false;
 }
 function route(){
@@ -772,18 +886,32 @@ document.addEventListener('click',e=>{if(links.classList.contains('open')&&!link
 window.addEventListener('resize',()=>{if(window.innerWidth>960&&links.classList.contains('open'))setMenu(false)},{passive:true});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&links.classList.contains('open')){setMenu(false);menu.focus()}});
 
-/* Contact form */
-const f=document.getElementById('cform'),m=document.getElementById('fmsg');
-f.addEventListener('submit',e=>{
+/* Contact form — delivered to the inbox via FormSubmit (formsubmit.co) */
+const FORM_TO='mompxmedia@gmail.com';
+const f=document.getElementById('cform'),m=document.getElementById('fmsg'),sendBtn=f.querySelector('button[type=submit]');
+const say=(cls,...parts)=>{m.className='msg';void m.offsetWidth;m.textContent='';m.append(...parts);m.classList.add('on',cls)};
+const mailLink=(subj,body,label)=>{const a=document.createElement('a');a.href='mailto:'+FORM_TO+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);a.textContent=label;a.style.color='var(--gold2)';return a};
+f.addEventListener('submit',async e=>{
  e.preventDefault();
  const v=id=>document.getElementById(id).value.trim();
- m.classList.remove('on');void m.offsetWidth;
- if(!v('f-name')||!/^\S+@\S+\.\S+$/.test(v('f-mail'))){m.textContent='Please add your name and a valid email address.';m.classList.add('on');return}
+ if(!v('f-name')||!/^\S+@\S+\.\S+$/.test(v('f-mail'))){say('err','Please add your name and a valid email address.');return}
+ if(v('f-honey'))return;
+ const nm=v('f-name');
+ const subj='New enquiry: '+v('f-svc')+' — '+nm;
  const body=`Name: ${v('f-name')}\nBusiness: ${v('f-biz')}\nEmail: ${v('f-mail')}\nPhone: ${v('f-ph')}\nService: ${v('f-svc')}\n\n${v('f-msg')}`;
- const a=document.createElement('a');
- a.href='mailto:mompxmedia@gmail.com?subject='+encodeURIComponent('Enquiry: '+v('f-svc'))+'&body='+encodeURIComponent(body);
- a.textContent='Open your email app to send it';a.style.color='var(--gold2)';
- m.textContent='';m.append('Thanks, '+v('f-name')+'! ',a,' — or write to us at mompxmedia@gmail.com.');m.classList.add('on');
+ const label=sendBtn.textContent;sendBtn.disabled=true;sendBtn.textContent='Sending…';
+ const ctl=('AbortController' in window)?new AbortController():null;const t=setTimeout(()=>ctl&&ctl.abort(),15000);
+ try{
+  const r=await fetch('https://formsubmit.co/ajax/'+FORM_TO,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},signal:ctl?ctl.signal:undefined,
+   body:JSON.stringify({Name:v('f-name'),Business:v('f-biz')||'—',Email:v('f-mail'),Phone:v('f-ph')||'—',Service:v('f-svc'),Message:v('f-msg')||'—',
+    _subject:subj,_replyto:v('f-mail'),_template:'table',_captcha:'false',_honey:''})});
+  const j=await r.json().catch(()=>({}));
+  if(!r.ok||String(j.success)!=='true')throw new Error(j.message||('HTTP '+r.status));
+  f.reset();
+  say('ok','Thank you, '+nm+'! Your enquiry has reached our team — we\'ll get back to you by email soon.');
+ }catch(err){
+  say('err','Sorry, we couldn\'t send that just now. ',mailLink(subj,body,'Email it to us instead'),' — or write to '+FORM_TO+'.');
+ }finally{clearTimeout(t);sendBtn.disabled=false;sendBtn.textContent=label}
 });
 }
 </script>
