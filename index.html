@@ -2,12 +2,19 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#070707">
 <meta name="format-detection" content="telephone=no">
 <title>MoMP x Media</title>
 <meta name="description" content="MoMP x Media — digital marketing and personal branding studio in Ramanathapuram, Tamil Nadu. A Blunar.Co company.">
 <link rel="icon" type="image/png" href="logo-192.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MoMP x Media">
+<meta property="og:title" content="MoMP x Media — Digital Marketing &amp; Personal Branding">
+<meta property="og:description" content="Digital marketing and personal branding studio from Ramanathapuram, Tamil Nadu. A Blunar.Co company.">
+<meta property="og:image" content="og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"MoMP x Media","description":"Digital marketing and personal branding studio","email":"mompxmedia@gmail.com","logo":"logo.png","image":"og-image.jpg","parentOrganization":{"@type":"Organization","name":"Blunar Co","url":"https://blunar.co.in"},"address":{"@type":"PostalAddress","streetAddress":"No. 30, Mariyamman Kovil Street","addressLocality":"Ramanathapuram","postalCode":"623501","addressRegion":"Tamil Nadu","addressCountry":"IN"},"founder":[{"@type":"Person","name":"Nandhu S Mahendran"},{"@type":"Person","name":"Thanesh Kumar K"},{"@type":"Person","name":"Syed Sulthan Ibrahim S"}]}</script>
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -68,8 +75,9 @@ img{-webkit-user-drag:none}.brand img{-webkit-touch-callout:none}
 
 <!-- NAV -->
 <style>
-header{position:-webkit-sticky;position:sticky;top:0;z-index:30;padding:calc(10px + env(safe-area-inset-top)) max(3vw,12px,env(safe-area-inset-right)) 0 max(3vw,12px,env(safe-area-inset-left))}
-.nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 10px 8px 10px;border-radius:999px;background:rgba(12,12,12,.55)}
+header{isolation:isolate;position:-webkit-sticky;position:sticky;top:0;z-index:30;padding:calc(10px + env(safe-area-inset-top)) max(3vw,12px,env(safe-area-inset-right)) 0 max(3vw,12px,env(safe-area-inset-left))}
+header::before{content:"";position:absolute;left:0;right:0;top:0;bottom:-18px;z-index:-1;pointer-events:none;background:linear-gradient(180deg,#070707 0,#070707 78%,rgba(7,7,7,0) 100%)}
+.nav{max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 10px 8px 10px;border-radius:999px;background:rgba(14,13,11,.82)}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
 .logo{width:56px;height:56px;flex:none;border-radius:50%;overflow:hidden;border:1px solid var(--gl);background:#000}
 .logo img{width:100%;height:100%;object-fit:contain}
@@ -95,7 +103,7 @@ header{position:-webkit-sticky;position:sticky;top:0;z-index:30;padding:calc(10p
 <header>
  <nav class="nav glass" aria-label="Main">
   <a class="brand" href="#home" aria-label="MoMP x Media home">
-   <span class="logo"><img src="logo-192.png" alt="MoMP x Media logo" width="56" height="56"></span>
+   <span class="logo"><img src="logo-192.png" alt="MoMP x Media logo" width="56" height="56" fetchpriority="high" decoding="async"></span>
    <span class="bn"><b>MoMP <span>x</span> Media</b><small>A <em>Blunar.Co</em> Company</small></span>
   </a>
   <button class="menu" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="links"><i></i><i></i><i></i></button>
@@ -450,7 +458,7 @@ a.st{display:block;text-decoration:none;transition:border-color .3s,transform .5
 </div></div>
 <div class="band beige"><div class="wrap">
  <div class="glass par rv">
-  <img src="logo.png" alt="MoMP x Media logo" width="1254" height="1254" loading="lazy">
+  <img src="logo-640.jpg" alt="MoMP x Media logo" width="640" height="640" loading="lazy" decoding="async">
   <div><span class="tag">A Blunar.Co company</span><h3 style="margin-top:14px">Backed by a technology group</h3>
    <p>MoMP x Media is part of Blunar Co, which builds software, apps, AI tools and digital products. Our clients get web, app and tech support under the same roof as their marketing.</p>
    <div class="fam"><span>Blunar Co</span><span class="me">MoMP x Media</span><span>Zeshin</span><span>Med Blunar</span><span>HodoMate</span></div></div>
@@ -469,7 +477,7 @@ a.st{display:block;text-decoration:none;transition:border-color .3s,transform .5
 <!-- ============ TEAM ============ -->
 <section class="page" id="pg-team" data-page="team">
 <style>
-.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.6vw,32px)}
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2.4vw,28px)}
 .mem{overflow:hidden;display:flex;flex-direction:column;padding:0!important}
 .mem .pic{position:relative;aspect-ratio:4/5;overflow:hidden;background:#f4f4f4;border-bottom:1px solid var(--gl)}
 .mem .pic img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;transition:transform 1.2s var(--ease)}
@@ -482,28 +490,35 @@ a.st{display:block;text-decoration:none;transition:border-color .3s,transform .5
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:8px}
 .chips i{font-style:normal;padding:8px 14px;border-radius:999px;font-size:13.5px;color:var(--beige);border:1px solid rgba(236,226,207,.2);background:rgba(236,226,207,.05)}
 @media(max-width:760px){.team{grid-template-columns:1fr}.mem .pic{aspect-ratio:1/1}}
-@media(min-width:761px) and (max-width:1024px){.mem .pic{aspect-ratio:1/1}}
+@media(min-width:761px) and (max-width:1100px){.team{grid-template-columns:repeat(2,minmax(0,1fr))}.mem .pic{aspect-ratio:1/1}.team .mem:last-child{grid-column:1/-1;flex-direction:row}.team .mem:last-child .pic{flex:0 0 42%;aspect-ratio:auto;min-height:100%;border-bottom:0;border-right:1px solid var(--gl)}}
 </style>
 <div class="band ph"><div class="wrap rv">
  <span class="tag glass">Our team</span>
  <h1>The people behind <span class="gold">MoMP x Media</span>.</h1>
- <p class="lead">Two founders, one standard: every brand we touch should look, sound and grow like a leader in its space.</p>
+ <p class="lead">Three founders, one standard: every brand we touch should look, sound and grow like a leader in its space.</p>
 </div></div>
 <div class="band" style="padding-top:0"><div class="wrap">
  <div class="team">
   <article class="glass mem rv l">
-   <div class="pic"><img src="team-nandhu.jpg" alt="Nandhu S Mahendran, Founder and CEO of MoMP x Media" width="751" height="1000" loading="lazy"><span>Founder</span></div>
+   <div class="pic"><img src="team-nandhu.jpg" alt="Nandhu S Mahendran, Founder and CEO of MoMP x Media" width="751" height="1000" loading="lazy" decoding="async"><span>Founder</span></div>
    <div class="bio"><h3>Nandhu S Mahendran</h3><div class="role">Founder · CEO · Branding Director</div>
     <p>Nandhu leads MoMP x Media's brand strategy and creative direction — shaping how each client looks, sounds and shows up online, from visual identity to personal-brand positioning.</p>
     <p>He is also the Founder &amp; CEO of Blunar Co, the technology group behind Zeshin, Med Blunar and HodoMate, so his branding work is grounded in how real products and businesses grow.</p>
     <div class="chips"><i>Brand strategy</i><i>Creative direction</i><i>Personal branding</i><i>Web products for 15+ companies</i><i>40+ technical event wins</i></div></div>
   </article>
   <article class="glass mem rv r">
-   <div class="pic"><img src="team-thanesh.jpg" alt="Thanesh Kumar K, Co-Founder and COO of MoMP x Media" width="1000" height="1000" loading="lazy"><span>Co-Founder</span></div>
+   <div class="pic"><img src="team-thanesh.jpg" alt="Thanesh Kumar K, Co-Founder and COO of MoMP x Media" width="1000" height="1000" loading="lazy" decoding="async"><span>Co-Founder</span></div>
    <div class="bio"><h3>Thanesh Kumar K</h3><div class="role">Co-Founder · COO · Marketing Director</div>
     <p>Thanesh runs MoMP x Media's marketing and day-to-day operations — planning campaigns, managing content delivery and keeping every client's calendar on track.</p>
     <p>He turns brand strategy into consistent execution across social media, content and ads, and makes sure the work is measured and improved month after month.</p>
     <div class="chips"><i>Marketing strategy</i><i>Campaign management</i><i>Operations</i><i>Client success</i></div></div>
+  </article>
+  <article class="glass mem rv">
+   <div class="pic"><img src="team-syed.jpg" alt="Syed Sulthan Ibrahim S, Co-Founder and CFO of MoMP x Media" width="750" height="1000" loading="lazy" decoding="async"><span>Co-Founder</span></div>
+   <div class="bio"><h3>Syed Sulthan Ibrahim S</h3><div class="role">Co-Founder · CFO · Client Relations Director</div>
+    <p>Syed manages MoMP x Media's finances and client relationships — from proposals and billing to budgets and the day-to-day partnership with every brand we work with.</p>
+    <p>He is often a client's first point of contact, making sure expectations are clear, timelines are kept and every engagement stays on a sound financial footing.</p>
+    <div class="chips"><i>Finance</i><i>Client relations</i><i>Proposals &amp; billing</i><i>Account management</i></div></div>
   </article>
  </div>
 </div></div>
@@ -594,7 +609,7 @@ footer{padding:clamp(24px,4vw,48px) max(5vw,16px) calc(24px + env(safe-area-inse
  <div class="ft-cta"><h2>Let's make your brand <span>unforgettable</span>.</h2><a class="btn p" href="#contact">Start a project →</a></div>
  <div class="ft-grid">
   <div class="ft-brand">
-   <a class="brand" href="#home"><span class="logo"><img src="logo-192.png" alt="" width="64" height="64" loading="lazy"></span><span class="bn"><b>MoMP <span>x</span> Media</b><small>A <em>Blunar.Co</em> Company</small></span></a>
+   <a class="brand" href="#home"><span class="logo"><img src="logo-192.png" alt="" width="64" height="64" loading="lazy" decoding="async"></span><span class="bn"><b>MoMP <span>x</span> Media</b><small>A <em>Blunar.Co</em> Company</small></span></a>
    <p>Digital marketing and personal branding studio from Ramanathapuram, Tamil Nadu — creating in Tamil, English and more.</p>
    <div class="ft-part"><a href="https://blunar.co.in">Part of <b>Blunar Co</b></a><a href="https://zeshin.in">Tech partner <b>Zeshin</b></a></div>
   </div>
