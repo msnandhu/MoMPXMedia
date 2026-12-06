@@ -53,7 +53,7 @@ button,input,select,textarea{-webkit-appearance:none;appearance:none;font:inheri
 @keyframes outR{to{opacity:0;transform:translate3d(80px,0,0)}}
 .rv{opacity:0;transform:translate3d(0,48px,0);transition:opacity .9s var(--ease),transform .9s var(--ease)}
 .rv.l{transform:translate3d(-64px,0,0)}.rv.r{transform:translate3d(64px,0,0)}.rv.in{opacity:1;transform:none}
-@media(max-width:700px){.rv.l,.rv.r{transform:translate3d(0,40px,0)}}
+@media(max-width:700px){.rv.l:not(.in),.rv.r:not(.in){transform:translate3d(0,40px,0)}}
 main{overflow-x:hidden}
 @supports (overflow:clip){main,.page,footer{overflow-x:clip}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
